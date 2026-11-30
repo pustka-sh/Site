@@ -10,3 +10,5 @@ node_modules/
 /data/
 coverage/
 .test-share-id
+
+/dist/
